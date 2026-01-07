@@ -25,25 +25,23 @@ Data is sourced from Our World in Data and includes daily observations for confi
 
 ## Key Findings
 
-\- Countries with higher vaccination rates tend to exhibit lower mortality rates
-
-\- Absolute case counts must be interpreted relative to population size
-
-\- Epidemic dynamics vary significantly across countries and over time
+- Countries with higher vaccination rates tend to exhibit lower mortality rates
+- Absolute case counts must be interpreted relative to population size
+- Epidemic dynamics vary significantly across countries and over time
 
 
 
-\## Tools
+## Tools
 
-\- Python
+- Python
 
-\- Pandas
+- Pandas
 
-\- Matplotlib
+- Matplotlib
 
-\- Seaborn
+- Seaborn
 
-\- Jupyter Notebook
+- Jupyter Notebook
 
 
 
